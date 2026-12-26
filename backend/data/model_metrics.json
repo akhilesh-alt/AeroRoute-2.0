@@ -1,0 +1,48 @@
+{
+  "pm25": {
+    "model": "PM2.5 Downscaler",
+    "cv_strategy": "Spatial 5-Fold GroupKFold (5x5 Hyderabad blocks)",
+    "rmse_mean": 2.5559,
+    "mae_mean": 2.0144,
+    "r2_mean": 0.9957,
+    "top_features": {
+      "bg_pm25": 0.6717,
+      "rain_mm": 0.2044,
+      "traffic_congestion": 0.046,
+      "plume_alignment": 0.0368,
+      "road_emission_factor": 0.0195,
+      "green_cooling_factor": 0.0103
+    }
+  },
+  "heat": {
+    "model": "Heat Index Downscaler",
+    "cv_strategy": "Spatial 5-Fold GroupKFold (5x5 Hyderabad blocks)",
+    "rmse_mean": 0.3731,
+    "mae_mean": 0.2974,
+    "r2_mean": 0.9984,
+    "top_features": {
+      "bg_heat_index_c": 0.7825,
+      "bg_temp_c": 0.2087,
+      "radiation": 0.0028,
+      "rain_mm": 0.0016,
+      "wind_speed": 0.0014,
+      "green_cooling_factor": 0.0013
+    }
+  },
+  "features": [
+    "bg_pm25",
+    "bg_temp_c",
+    "bg_humidity",
+    "bg_heat_index_c",
+    "wind_speed",
+    "radiation",
+    "rain_mm",
+    "road_emission_factor",
+    "green_cooling_factor",
+    "dist_ind_km",
+    "plume_alignment",
+    "traffic_congestion",
+    "hour_sin",
+    "hour_cos"
+  ]
+}
